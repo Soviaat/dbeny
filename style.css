@@ -16,6 +16,20 @@
     flex-direction: row;
 }
 
+dl > dt > h3 {
+    width: max-content;
+}
+
+.these {
+    display: flex
+}
+
+dl > dd {
+    font-size: .85rem;
+    margin-bottom: .5rem;
+    max-width: 15rem;
+}
+
 html {
     color-scheme: dark;
 }
